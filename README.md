@@ -27,9 +27,9 @@ A lightweight, **100% local Retrieval-Augmented Generation (RAG)** academic docu
    ```
 4. **Launch the Streamlit Web Interface:**
    ```powershell
-   python -m streamlit run app.py --server.address 127.0.0.1
+   python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8502
    ```
-   Open in your browser: **http://127.0.0.1:8501**
+   Open in your browser: **http://127.0.0.1:8502**
 
 ## Streamlit Interface Features (`app.py`)
 - **Live Local Status Header:** Verifies real-time connectivity to `http://127.0.0.1:11434` and `qwen2.5:1.5b` availability (never claims connected unless verified).
