@@ -1,0 +1,15 @@
+# Known Limitations — CampusMind AI
+
+This document records observed system limitations and retrieval weaknesses discovered during exploratory testing. These are preserved without ad-hoc tuning prior to the controlled 25-question evaluation experiment.
+
+## 1. Retrieval Weaknesses (Observed in Phase 3 Smoke Tests)
+- **Repeated Running Header Contamination:** Every page of the AICTE Model Curriculum PDF contains the repeated header *"AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS))"*. Queries mentioning *"AICTE"*, *"AI"*, *"Data Science"*, or *"Curriculum"* can match this boilerplate header on unrelated pages instead of the target syllabus section or credit summary table.
+- **Irrelevant Generic Word Matches:** Because aggressive stop-word removal is intentionally avoided to preserve question intent, common question terms (such as *"what"*, *"is"*, *"covered"*, *"in"*, *"topics"*) can boost non-target chunks when domain-specific terms are phrased differently in the PDF.
+- **Lexical-Only Vocabulary Mismatch:** Classical BM25 and TF-IDF rely on exact token overlap. Synonyms or abbreviations (e.g., *"Database Management Systems"* vs. *"DBMS"* or *"Database Systems"*) may rank lower or miss relevant passages.
+- **Incomplete Context from Page-Bounded Chunking:** Keeping chunks strictly within a single physical PDF page guarantees exact 1-based page citations, but long syllabus tables or multi-page course descriptions may be split across adjacent pages, resulting in partial context within a single 200-word chunk.
+
+## 2. Generation & Hardware Constraints
+- **CPU-First Inference Latency:** Running `qwen2.5:1.5b` on an Intel Core i3-10110U with 8 GB RAM (`num_gpu=0`, `num_thread=4`) takes several seconds per response, especially on cold model load.
+- **Low Available System RAM:** On an 8 GB Windows machine running background applications, available RAM can drop below 1 GB. Process RSS measurements are monitored and warnings are emitted when available RAM is low.
+- **Citation Validation Is Not Factual Proof:** Structured JSON output (`format` schema on Ollama `0.40.26`) enforces valid `evidence_ids` (`S1`/`S2`/`S3`) mapped to physical PDF pages and rejects malformed, truncated, or contradictory responses. However, valid citation IDs do **not** guarantee that every word of the model's prose is strictly supported by the cited chunk (for example, in the Phase 4.1 Q1 smoke test, `qwen2.5:1.5b` cited Page 81 accurately but generalized a few Discrete Mathematics subtopics beyond the exact Page 81 snippet).
+- **Memory Approximation & Runner Accounting:** In Phase 4.1, `src/metrics.py` was updated to traverse recursive child processes of Ollama (capturing `llama-server.exe` at ~1.19–1.25 GB RSS instead of only ~54 MB for `ollama.exe`) and to query Ollama's `/api/ps` endpoint (~1,060.79 MB model-reported allocation). Background peak RSS sampling remains an approximation at discrete intervals, and summing RSS across multiple processes may count shared memory pages more than once.

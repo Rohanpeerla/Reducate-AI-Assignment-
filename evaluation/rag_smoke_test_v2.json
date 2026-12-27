@@ -1,0 +1,278 @@
+{
+  "generated_at": "2026-12-27T16:18:16",
+  "note": "Phase 4.1 exploratory smoke test v2 (structured JSON output + runner RSS + /api/ps).",
+  "retrieval_mode": "bm25",
+  "top_k": 3,
+  "index_init_time_ms": 314.2,
+  "tests": [
+    {
+      "category": "straightforward_in_document",
+      "result": {
+        "question": "What topics are covered in Discrete Mathematics?",
+        "answer": "The topics covered in Discrete Mathematics include graph theory, combinatorics, logic, set theory, number theory, and algorithms.",
+        "status": "answered",
+        "retrieval_mode": "bm25",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "curriculum_p081_c001",
+            "source": "curriculum.pdf",
+            "page_number": 81,
+            "text": "AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 80 theory problems including minimal spanning tree, graph coloring problems, min cut max flow problems etc. Text Books: 1. C. L. Liu, Elements of Discrete Mathematics, 2nd Ed., Tata McGraw-Hill, 2000. 2. R. C. Penner, Discrete Mathematics: Proof Techniques and Mathematical Structures, World Scientific, 1999. 3. S.B. Singh, Discrete Structures, Khanna Book Publishing Company, 2019. References: 1. R. L. Graham, D E Knuth, and O Patashnik, Concrete Mathematics, 2nd Ed., Addison- Wesley, 1994. 2. K. H. Rosen, Discrete Mathematics & its Applications, 6th Ed., Tata McGraw-Hill, 2007. 3. J. L. Hein, Discrete Structures, Logic, and Computability, 3rd Ed., Jones and Bartlett, 2010. 4. N. Deo, Graph Theory, Prentice Hall of India, 1974. 5. S. Lipschutz and M. L. Lipson, Schaum's Outline of Theory and Problems of Discrete Mathematics, 2nd Ed., Tata McGraw-Hill, 1999. 6. J. P. Tremblay and R. P. Manohar, Discrete Mathematics with Applications to Computer Science, Tata McGraw-Hill, 1997. Course Outcomes: The students will be: • Be able to construct simple mathematical proofs and to verify them • Have substantial experience to comprehend formal logical arguments • Be skillful in",
+            "word_count": 200,
+            "retrieval_score": 12.730438,
+            "rank": 1,
+            "retrieval_method": "bm25"
+          },
+          {
+            "chunk_id": "curriculum_p065_c002",
+            "source": "curriculum.pdf",
+            "page_number": 65,
+            "text": "within the student in every activity, leading to continuous self-evolution. 6. This self-exploration also enables them to critically evaluate their pre-conditionings and present beliefs. 2-COURSE TOPICS The course has 28 lectures and 14 tutorials in 5 modules. The lectures and tutorials are of 01-hour duration. Tutorial sessions are to be used to explore and practice what has been proposed during the lecture sessions. The Teacher’s Manual provides the outline for lectures as well as practice sessions. The teacher is expected to present the issues to be discussed as propositions and encourage the students to have a dialogue. The syllabus for the lectures and practice sessions is given below: Module 1 – Introduction to Value Education (6 lectures and 3 tutorials for practice session) Lecture 1: Right Understanding, Relationship and Physical Facility (Holistic Development and the Role of Education) Lecture 2: Understanding Value Education Tutorial 1: Practice Session PS1 Sharing about Oneself Lecture 3: Self-exploration as the Process for Value Education Lecture 4: Continuous Happiness and Prosperity – the Basic Human Aspirations Tutorial 2: Practice Session PS2 Exploring Human Consciousness Lecture 5: Happiness and Prosperity – Current Scenario Lecture 6: Method to Fulfill the Basic Human Aspirations Tutorial 3: Practice Session",
+            "word_count": 200,
+            "retrieval_score": 8.332263,
+            "rank": 2,
+            "retrieval_method": "bm25"
+          },
+          {
+            "chunk_id": "curriculum_p070_c001",
+            "source": "curriculum.pdf",
+            "page_number": 70,
+            "text": "AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 69 As an example, PS 7 is a practice session in module 3 regarding trust. It is explained below: [[ PS 7: Form small groups in the class and in that group initiate dialogue and ask the eight questions related to trust. The eight questions are: 1a. Do I want to make myself happy? 1b. Am I able to make myself always happy? 2a. Do I want to make the other happy? 2b. Am I able to make the other always happy? 3a. Does the other want to make him happy? 3b. Is the other able to make him always happy? 4a. Does the other want to make me happy? 4b. Is the other able to make me always happy? Intention (Natural Acceptance) What is the answer? Competence What is the answer? Let each student answer the questions for himself/herself and everyone else. Discuss the difference between intention and competence. Observe whether you evaluate your intention and competence as well as the others’ intention and competence. Expected outcome of PS 7: The students are able to see that the first four questions",
+            "word_count": 200,
+            "retrieval_score": 7.904275,
+            "rank": 3,
+            "retrieval_method": "bm25"
+          }
+        ],
+        "cited_sources": [
+          {
+            "evidence_id": "S1",
+            "chunk_id": "curriculum_p081_c001",
+            "source": "curriculum.pdf",
+            "page_number": 81,
+            "text": "AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 80 theory problems including minimal spanning tree, graph coloring problems, min cut max flow problems etc. Text Books: 1. C. L. Liu, Elements of Discrete Mathematics, 2nd Ed., Tata McGraw-Hill, 2000. 2. R. C. Penner, Discrete Mathematics: Proof Techniques and Mathematical Structures, World Scientific, 1999. 3. S.B. Singh, Discrete Structures, Khanna Book Publishing Company, 2019. References: 1. R. L. Graham, D E Knuth, and O Patashnik, Concrete Mathematics, 2nd Ed., Addison- Wesley, 1994. 2. K. H. Rosen, Discrete Mathematics & its Applications, 6th Ed., Tata McGraw-Hill, 2007. 3. J. L. Hein, Discrete Structures, Logic, and Computability, 3rd Ed., Jones and Bartlett, 2010. 4. N. Deo, Graph Theory, Prentice Hall of India, 1974. 5. S. Lipschutz and M. L. Lipson, Schaum's Outline of Theory and Problems of Discrete Mathematics, 2nd Ed., Tata McGraw-Hill, 1999. 6. J. P. Tremblay and R. P. Manohar, Discrete Mathematics with Applications to Computer Science, Tata McGraw-Hill, 1997. Course Outcomes: The students will be: • Be able to construct simple mathematical proofs and to verify them • Have substantial experience to comprehend formal logical arguments • Be skillful in"
+          }
+        ],
+        "citation_validation_status": "valid",
+        "citation_note": "Valid citation IDs confirm mapping to retrieved physical PDF pages; they do not guarantee factual correctness.",
+        "retrieval_time_ms": 2.58,
+        "generation_time_seconds": 31.9876,
+        "total_response_time_seconds": 32.0494,
+        "ollama_stats": {
+          "total_duration_seconds": 31.8449,
+          "load_duration_seconds": 4.9327,
+          "prompt_eval_count": 1192,
+          "prompt_eval_duration_seconds": 21.5394,
+          "eval_count": 53,
+          "eval_duration_seconds": 5.3351,
+          "generated_tokens_per_second": 9.93,
+          "done_reason": "stop",
+          "is_truncated": false
+        },
+        "memory_stats": {
+          "python_process_rss_mb": 129.36,
+          "ollama_process_rss_mb": 1189.31,
+          "ollama_process_count": 3,
+          "ollama_ps_loaded_models": [
+            {
+              "name": "qwen2.5:1.5b",
+              "reported_size_mb": 1060.79,
+              "reported_vram_mb": 0.0,
+              "context_length": 2048,
+              "runner": "llamacpp"
+            }
+          ],
+          "system_total_ram_gb": 7.84,
+          "system_available_ram_gb": 0.71,
+          "system_memory_percent": 90.9,
+          "low_ram_warning": true,
+          "low_ram_warning_message": "Low available system RAM (732 MB < 1024 MB threshold). Local CPU inference may be slower.",
+          "notes": "Ollama RSS includes Ollama and child runner processes (e.g., llama-server.exe) deduplicated by PID; summed RSS across processes may count shared memory more than once. /api/ps values are model-reported allocations, distinct from OS RSS. Peak memory values are sampled approximations.",
+          "peak_python_rss_mb_approx": 129.36,
+          "peak_ollama_rss_mb_approx": 1197.96,
+          "memory_samples_collected": 53
+        },
+        "error": null
+      }
+    },
+    {
+      "category": "complex_academic",
+      "result": {
+        "question": "What are the course objectives and key topics for Machine Learning?",
+        "answer": "The course objectives for Machine Learning include improving the Fairness, Accountability, and Transparency and Security of machine learning models, discussing the difficulties in achieving these objectives, and emerging technical approaches in this topic. Key topics covered include biases and fairness, fair representation learning, fairness through input manipulation, fair NLP, fairness in vision representations, fair causal reasoning, and interpretability and transparency.",
+        "status": "answered",
+        "retrieval_mode": "bm25",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "curriculum_p141_c001",
+            "source": "curriculum.pdf",
+            "page_number": 141,
+            "text": "AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 140 Course Code : XXNNN Course Title : Advanced Machine Learning Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PE Course Objective: This course is an introduction to the techniques for improving the Fairness, Accountability, and Transparency and Security of a machine learning model in addition to its performance. It would discuss the difficulties in achieving these objectives and the emerging technical approaches in this topic. In this course, we will study the rigorous computer science techniques necessary and dive into the technical underpinnings of topics including fairness, robustness, interpretability, accountability, and privacy. We will also discuss several application areas where we can apply these techniques. This course requires students to have intermediate mathematical and programming backgrounds in machine learning and deep learning. Course Content: Biases and Fairness, Fair representation learning, fairness through input manipulation, Fair NLP, Fairness in vision representations, Fair causal reasoning Interpretability and transparency, feature interaction for interpretability, Example and visualization-based methods, interpreting deep neural networks, Robustness and adversarial attacks, adversarial defence, Privacy of data, differential privacy, federated learning Text Books:  Barocas,",
+            "word_count": 200,
+            "retrieval_score": 19.678393,
+            "rank": 1,
+            "retrieval_method": "bm25"
+          },
+          {
+            "chunk_id": "curriculum_p137_c001",
+            "source": "curriculum.pdf",
+            "page_number": 137,
+            "text": "AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 136 Course Code : XXNNN Course Title : Mathematics for Machine Learning Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PE Course Objective: This course will discuss the rich mathematical theory needed for developing efficient, accurate and robust machine learning algorithms. This course will focus on selected advanced topics from linear algebra, calculus, optimization, probability theory and statistics with strong linkage with machine learning. Applications of these topics will be introduced in ML with help of some real-life examples. Course Content: Introduction to Theory of Learning: meaning of learning, overfitting etc., Convex functions and sets, Convex Optimization, Optimization Formulations of Data Analysis Problems, Regularization, Lasso, Gradient and Sub-gradient descent for non- smooth functions e.g.: SVM, Online Gradient Descent e.g.: Stochastic Gradient Descent and its applications (NN), Duality and its examples, Accelerating Gradient Descent, Randomized Linear Algebra and applications to machine learning, Maximum likelihood estimation (MLE) in Binomial, Multinomial, Gaussian, models in exponential family. Expectation Maximization (EM) based learning in Mixture models, Hidden Markov Model, Dirichlet processes (Clustering). Bayesian Machine Learning, estimating decisions using posterior distributions, Model",
+            "word_count": 200,
+            "retrieval_score": 17.796237,
+            "rank": 2,
+            "retrieval_method": "bm25"
+          },
+          {
+            "chunk_id": "curriculum_p096_c001",
+            "source": "curriculum.pdf",
+            "page_number": 96,
+            "text": "AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 95 Matrix Factorization and Matrix Completion, Generative Models (mixture models and latent factor models), Assorted Topics, Evaluating Machine Learning algorithms and Model Selection, Ensemble Methods (Boosting, Bagging, Random Forests), Sparse Modeling and Estimation, Introduction to Deep Learning and Feature Representation Learning, How GPUs are used in Deep Learning Networks. Text Books: 1. Kevin Murphy, Machine Learning: A Probabilistic Perspective, MIT Press, 2012. 2. Jeeva Jose, Introduction to Machine Learning, Khanna Book Publishing Company, 2020 References: 1. Trevor Hastie, Robert Tibshirani, Jerome Friedman, The Elements of Statistical Learning, Springer 2009. 2. Christopher Bishop, Pattern Recognition and Machine Learning, Springer, 2007. Course Outcomes: A student after completing this course should be able to: • Identify instance based learning algorithms • Design neural network to solve classification and function approximation problems • Build optimal classifiers using genetic algorithms • Analyze probabilistic methods for learning ***** Course Code : PC210 Course Title : Architecture for Management of Large Datasets Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PC Course Objective: This course provides an introduction to large scale distributed data",
+            "word_count": 200,
+            "retrieval_score": 17.485967,
+            "rank": 3,
+            "retrieval_method": "bm25"
+          }
+        ],
+        "cited_sources": [
+          {
+            "evidence_id": "S1",
+            "chunk_id": "curriculum_p141_c001",
+            "source": "curriculum.pdf",
+            "page_number": 141,
+            "text": "AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 140 Course Code : XXNNN Course Title : Advanced Machine Learning Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PE Course Objective: This course is an introduction to the techniques for improving the Fairness, Accountability, and Transparency and Security of a machine learning model in addition to its performance. It would discuss the difficulties in achieving these objectives and the emerging technical approaches in this topic. In this course, we will study the rigorous computer science techniques necessary and dive into the technical underpinnings of topics including fairness, robustness, interpretability, accountability, and privacy. We will also discuss several application areas where we can apply these techniques. This course requires students to have intermediate mathematical and programming backgrounds in machine learning and deep learning. Course Content: Biases and Fairness, Fair representation learning, fairness through input manipulation, Fair NLP, Fairness in vision representations, Fair causal reasoning Interpretability and transparency, feature interaction for interpretability, Example and visualization-based methods, interpreting deep neural networks, Robustness and adversarial attacks, adversarial defence, Privacy of data, differential privacy, federated learning Text Books:  Barocas,"
+          },
+          {
+            "evidence_id": "S2",
+            "chunk_id": "curriculum_p137_c001",
+            "source": "curriculum.pdf",
+            "page_number": 137,
+            "text": "AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 136 Course Code : XXNNN Course Title : Mathematics for Machine Learning Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PE Course Objective: This course will discuss the rich mathematical theory needed for developing efficient, accurate and robust machine learning algorithms. This course will focus on selected advanced topics from linear algebra, calculus, optimization, probability theory and statistics with strong linkage with machine learning. Applications of these topics will be introduced in ML with help of some real-life examples. Course Content: Introduction to Theory of Learning: meaning of learning, overfitting etc., Convex functions and sets, Convex Optimization, Optimization Formulations of Data Analysis Problems, Regularization, Lasso, Gradient and Sub-gradient descent for non- smooth functions e.g.: SVM, Online Gradient Descent e.g.: Stochastic Gradient Descent and its applications (NN), Duality and its examples, Accelerating Gradient Descent, Randomized Linear Algebra and applications to machine learning, Maximum likelihood estimation (MLE) in Binomial, Multinomial, Gaussian, models in exponential family. Expectation Maximization (EM) based learning in Mixture models, Hidden Markov Model, Dirichlet processes (Clustering). Bayesian Machine Learning, estimating decisions using posterior distributions, Model"
+          }
+        ],
+        "citation_validation_status": "valid",
+        "citation_note": "Valid citation IDs confirm mapping to retrieved physical PDF pages; they do not guarantee factual correctness.",
+        "retrieval_time_ms": 2.84,
+        "generation_time_seconds": 25.0673,
+        "total_response_time_seconds": 25.118,
+        "ollama_stats": {
+          "total_duration_seconds": 24.936,
+          "load_duration_seconds": 0.0223,
+          "prompt_eval_count": 1028,
+          "prompt_eval_duration_seconds": 14.482,
+          "eval_count": 107,
+          "eval_duration_seconds": 10.3694,
+          "generated_tokens_per_second": 10.32,
+          "done_reason": "stop",
+          "is_truncated": false
+        },
+        "memory_stats": {
+          "python_process_rss_mb": 129.32,
+          "ollama_process_rss_mb": 1224.43,
+          "ollama_process_count": 3,
+          "ollama_ps_loaded_models": [
+            {
+              "name": "qwen2.5:1.5b",
+              "reported_size_mb": 1060.79,
+              "reported_vram_mb": 0.0,
+              "context_length": 2048,
+              "runner": "llamacpp"
+            }
+          ],
+          "system_total_ram_gb": 7.84,
+          "system_available_ram_gb": 0.64,
+          "system_memory_percent": 91.8,
+          "low_ram_warning": true,
+          "low_ram_warning_message": "Low available system RAM (654 MB < 1024 MB threshold). Local CPU inference may be slower.",
+          "notes": "Ollama RSS includes Ollama and child runner processes (e.g., llama-server.exe) deduplicated by PID; summed RSS across processes may count shared memory more than once. /api/ps values are model-reported allocations, distinct from OS RSS. Peak memory values are sampled approximations.",
+          "peak_python_rss_mb_approx": 129.4,
+          "peak_ollama_rss_mb_approx": 1224.43,
+          "memory_samples_collected": 50
+        },
+        "error": null
+      }
+    },
+    {
+      "category": "absent_from_document",
+      "result": {
+        "question": "What is the hostel fee structure and mess menu at IIT Bombay?",
+        "answer": "The provided document does not contain sufficient information to answer this question.",
+        "status": "insufficient_evidence",
+        "retrieval_mode": "bm25",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "curriculum_p036_c001",
+            "source": "curriculum.pdf",
+            "page_number": 36,
+            "text": "AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 35 TEXTBOOKS/REFERENCES: 1. Eisberg and Resnick, Introduction to Quantum Physics 2. A.B. Bhattacharya, Engineering Physics 3. D. J. Griffiths, Quantum mechanics 4. Richard Robinett, Quantum Mechanics 5. Daniel McQuarrie, Quantum Chemistry 6. Manisha Agrawal, Engineering Chemistry Alternative NPTEL/SWAYAM Course: S. No. NPTEL Course Name Instructor Host Institute 1 INTRODUCTION TO ELECTROMAGNETIC THEORY PROF. MANOJ HARBOLA IIT KANPUR 2 QUANTUM MECHANICS I PROF. P. RAMADEVI IIT BOMBAY EXPERIMENTS THAT MAY BE PERFORMED THROUGH VIRTUAL LABS: S. No. Experiment Name Experiment Link(s) 1 Photoelectric effect experiment. http://mpv-au.vlabs.ac.in/modern- physics/Photo_Electric_Effect/ ----------------------------------------------------------------------------------------------------------------- Astronomy & Astrophysics Pre-requisites (if any): Module 1: Introduction to Cosmology, Big Bang Cosmology, Cosmological Red Shift, Hubble’s Law, Module 2: Matter and Radiation, Accelerating Universe and Dark Energy. Module 3: Universe structure, the Early Universe, Primordial Nucleo synthesis, Cosmic Microwave Background Radiation (CMBR) Module 4: Particle Physics and High Energy Physics: The Standard model of particle physics, elementary particle classification, fermions and bosons, electromagnetic, weak and strong processes. Introduction to Large Hadron Collider. Text Books: 1. By Suresh Chandra, Mohit Kumar Sharma, “A Textbook of Astronomy and Astrophysics” 1st Edition, Dreamtech Press, 2019. 2.",
+            "word_count": 200,
+            "retrieval_score": 13.85861,
+            "rank": 1,
+            "retrieval_method": "bm25"
+          },
+          {
+            "chunk_id": "curriculum_p072_c002",
+            "source": "curriculum.pdf",
+            "page_number": 72,
+            "text": "and human nature in mind. They would have better critical ability. They would also become sensitive to their commitment towards what they have understood (human values, human relationship and human society). It is hoped that they would be able to apply what they have learnt to their own self in different day-to-day settings in real life, at least a beginning would be made in this direction. Therefore, the course and further follow up is expected to positively impact common graduate attributes like: 1. Holistic vision of life 2. Socially responsible behaviour 3. Environmentally responsible work 4. Ethical human conduct 5. Having Competence and Capabilities for Maintaining Health and Hygiene 6. Appreciation and aspiration for excellence (merit) and gratitude for all This is only an introductory foundational input. It would be desirable to follow it up by a) Faculty-student or mentor-mentee programs throughout their time with the institution b) Higher level courses on human values in every aspect of living. ******",
+            "word_count": 160,
+            "retrieval_score": 11.140747,
+            "rank": 2,
+            "retrieval_method": "bm25"
+          },
+          {
+            "chunk_id": "curriculum_p070_c001",
+            "source": "curriculum.pdf",
+            "page_number": 70,
+            "text": "AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 69 As an example, PS 7 is a practice session in module 3 regarding trust. It is explained below: [[ PS 7: Form small groups in the class and in that group initiate dialogue and ask the eight questions related to trust. The eight questions are: 1a. Do I want to make myself happy? 1b. Am I able to make myself always happy? 2a. Do I want to make the other happy? 2b. Am I able to make the other always happy? 3a. Does the other want to make him happy? 3b. Is the other able to make him always happy? 4a. Does the other want to make me happy? 4b. Is the other able to make me always happy? Intention (Natural Acceptance) What is the answer? Competence What is the answer? Let each student answer the questions for himself/herself and everyone else. Discuss the difference between intention and competence. Observe whether you evaluate your intention and competence as well as the others’ intention and competence. Expected outcome of PS 7: The students are able to see that the first four questions",
+            "word_count": 200,
+            "retrieval_score": 10.823182,
+            "rank": 3,
+            "retrieval_method": "bm25"
+          }
+        ],
+        "cited_sources": [],
+        "citation_validation_status": "not_applicable_refusal",
+        "citation_note": "Valid citation IDs confirm mapping to retrieved physical PDF pages; they do not guarantee factual correctness.",
+        "retrieval_time_ms": 2.94,
+        "generation_time_seconds": 19.5832,
+        "total_response_time_seconds": 19.6347,
+        "ollama_stats": {
+          "total_duration_seconds": 19.4575,
+          "load_duration_seconds": 0.0138,
+          "prompt_eval_count": 1074,
+          "prompt_eval_duration_seconds": 15.1531,
+          "eval_count": 44,
+          "eval_duration_seconds": 4.2368,
+          "generated_tokens_per_second": 10.39,
+          "done_reason": "stop",
+          "is_truncated": false
+        },
+        "memory_stats": {
+          "python_process_rss_mb": 129.32,
+          "ollama_process_rss_mb": 1253.66,
+          "ollama_process_count": 3,
+          "ollama_ps_loaded_models": [
+            {
+              "name": "qwen2.5:1.5b",
+              "reported_size_mb": 1060.79,
+              "reported_vram_mb": 0.0,
+              "context_length": 2048,
+              "runner": "llamacpp"
+            }
+          ],
+          "system_total_ram_gb": 7.84,
+          "system_available_ram_gb": 0.59,
+          "system_memory_percent": 92.4,
+          "low_ram_warning": true,
+          "low_ram_warning_message": "Low available system RAM (607 MB < 1024 MB threshold). Local CPU inference may be slower.",
+          "notes": "Ollama RSS includes Ollama and child runner processes (e.g., llama-server.exe) deduplicated by PID; summed RSS across processes may count shared memory more than once. /api/ps values are model-reported allocations, distinct from OS RSS. Peak memory values are sampled approximations.",
+          "peak_python_rss_mb_approx": 129.35,
+          "peak_ollama_rss_mb_approx": 1253.71,
+          "memory_samples_collected": 31
+        },
+        "error": null
+      }
+    }
+  ]
+}
